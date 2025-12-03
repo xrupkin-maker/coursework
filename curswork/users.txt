@@ -1,0 +1,51 @@
+
+Role: admin
+Login: admin
+Salt: a2kK33J8DPxtwLzL
+Password: 42ffeff2035094e9
+
+Role: teacher
+Login: 2
+Salt: ajYbuxcMOTRYw77I
+Password: 370d38290e5faac7
+
+Role: user
+Login: 11
+Salt: vXWs4qAqWZp2DsxB
+Password: 9ac2f6010928e632
+
+Role: user
+Login: 5
+Salt: Qkwic8sIeL6hm2Aw
+Password: 62de325aa72a8f78
+
+Role: teacher
+Login: 6
+Salt: K6A1eOw50FrjpHpG
+Password: 7aac7304b0fe8271
+
+Role: teacher
+Login: t
+Salt: 5o0R25KpipALlQXv
+Password: c82f5b9a556ef713
+
+Role: user
+Login: 123
+Salt: J1FOsfIqmnTkGJWX
+Password: 17ac5fd759ff9008
+
+Role: user
+Login: u1
+Salt: CIoASZGBD6TKDHqc
+Password: 9c44fc6ca834feda
+
+Role: user
+Login: qw
+Salt: srGIP4P10IbEuOwK
+Password: 26f9e3103b040e44
+
+Role: teacher
+Login: teacher
+Salt: i1ob7oNDbKmbtGky
+Password: d9426698df28ce53
+
